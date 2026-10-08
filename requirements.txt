@@ -1,0 +1,7 @@
+fastapi
+uvicorn
+google-genai
+line-bot-sdk
+opencv-python
+python-multipart
+python-dotenv
